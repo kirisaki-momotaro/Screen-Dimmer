@@ -3,5 +3,5 @@
   "name": "Screen Dimmer",
   "description": "Dim the desktop below its usual brightness with a top-bar slider.",
   "shell-version": ["46"],
-  "url": "https://github.com/kirisaki-momotaro/Screen-Dimmer"
+  "url": "https://github.com/kirisaki-momotaro/gnome-screen-dimmer"
 }
